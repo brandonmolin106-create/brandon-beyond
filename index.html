@@ -1800,7 +1800,7 @@ window.SITE = {
  {"id": "7702912065366756615", "t": "Reminder For You #107", "c": "motivation", "d": "2026-10-31", "s": 86, "v": 449, "l": 19, "m": "som original"},
  {"id": "7701012687387479314", "t": "Keep Going Talk #106", "c": "motivation", "d": "2026-10-26", "s": 140, "v": 272, "l": 21, "m": "Rust on the Pump"},
  {"id": "7700993655028469010", "t": "Late Night Reflection #91 · A Warm Loaf Rising", "c": "reflect", "d": "2026-10-26", "s": 111, "v": 212, "l": 13, "m": "A Warm Loaf Rising"},
- {"id": "7698402902523661576", "t": "Introduction of myself", "c": "motivation", "d": "2026-10-19", "s": 163, "v": 434, "l": 18, "m": "оригинальный звук - ꧁𝕊𝕠𝕦𝕝꧂", "g": ["fyp", "introducemyself", "expression"]},
+ {"id": "7698402902523661576", "t": "Introduction of myself", "c": "motivation", "d": "2026-10-19", "s": 163, "v": 434, "l": 18, "m": "оригинальный звук - ꧁𝕊𝕠𝕦𝕝꧂", "g": ["fyp", "introducemyself", "expression"], "p": 1},
  {"id": "7697577180464745735", "t": "Note To Self #104", "c": "motivation", "d": "2026-10-17", "s": 86, "v": 488, "l": 25, "m": "original sound"},
  {"id": "7696774506798517512", "t": "Your mind says no, but how would it know, if your feet have never tried to go", "c": "quotes", "d": "2026-10-15", "s": 14, "v": 383, "l": 19, "m": "Echoes in the Void"},
  {"id": "7696675378898668807", "t": "You can't see how far you can go if fear is the only thing you follow", "c": "quotes", "d": "2026-10-14", "s": 22, "v": 565, "l": 16, "m": "original sound", "sl": 1},
@@ -2118,7 +2118,6 @@ window.SITE = {
  {"id": "7560741642693659911", "t": "You Got This Talk #29", "c": "motivation", "d": "2025-10-13", "s": 33, "v": 497, "l": 33, "m": "original sound"},
  {"id": "7560671698811391239", "t": "Mood Track #19 · Monkeyshine-JP", "c": "songs", "d": "2025-10-13", "s": 27, "v": 353, "l": 18, "m": "Monkeyshine-JP"},
  {"id": "7560666369352568071", "t": "Just if you forgot: you are amazing", "c": "quotes", "d": "2025-10-13", "s": 7, "v": 543, "l": 36, "m": "original sound"},
- {"id": "7560378479389248775", "t": "Honest Words #28", "c": "motivation", "d": "2025-10-12", "s": 114, "v": 15300, "l": 85, "m": "original sound", "p": 1},
  {"id": "7559578949328702728", "t": "Reminder For You #27 · Blue Danube Waltz", "c": "motivation", "d": "2025-10-10", "s": 75, "v": 351, "l": 21, "m": "Blue Danube Waltz"},
  {"id": "7558804142945520904", "t": "Keep Going Talk #26", "c": "motivation", "d": "2025-10-08", "s": 31, "v": 725, "l": 34, "m": "original sound"},
  {"id": "7557714341643046162", "t": "Straight Talk #25", "c": "motivation", "d": "2025-10-05", "s": 47, "v": 482, "l": 33, "m": "original sound"},
@@ -2305,7 +2304,7 @@ window.SIZES = {"7717246489759698194": 4594421, "7716222114990443783": 9501876, 
   }
   function cardFor(v) {
     const b = document.createElement("button"); b.className = "card"; b.type = "button"; b.dataset.id = v.id;
-    b.innerHTML = `<div class="thumb"><img src="${v.poster}" alt="" loading="lazy" decoding="async" width="360" height="640">${v.pinned ? '<span class="top-badge">Most viewed</span>' : ""}<span class="views">${fmt(v.views)} views</span><span class="dur">${v.slide ? "Slides " : ""}${mmss(v.dur)}</span></div><div class="meta" data-meta>${metaHtml(v)}</div>`;
+    b.innerHTML = `<div class="thumb"><img src="${v.poster}" alt="" loading="lazy" decoding="async" width="360" height="640">${v.pinned ? '<span class="top-badge">Pinned</span>' : ""}<span class="views">${fmt(v.views)} views</span><span class="dur">${v.slide ? "Slides " : ""}${mmss(v.dur)}</span></div><div class="meta" data-meta>${metaHtml(v)}</div>`;
     b.addEventListener("click", () => { if (b.closest("#feed")) visible = feedList; openModal(v._i); });
     return b;
   }
