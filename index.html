@@ -1527,6 +1527,26 @@ main { position: relative; }
 .hl-row .card { scroll-snap-align: start; animation: none; }
 @media (max-width: 480px) { .hl-row { grid-auto-columns: 42%; gap: 8px; } }
 @media (min-width: 1100px) { .hl-row { grid-auto-flow: row; grid-template-columns: repeat(8, minmax(0, 1fr)); overflow: visible; } }
+/* ===== Store: featured Gumroad product ===== */
+.store-feature { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); margin-bottom: 8px; }
+.store-banner { position: relative; display: flex; align-items: center; background: #111; }
+.store-banner img { width: 100%; height: auto; aspect-ratio: 1671 / 941; object-fit: contain; transition: transform .6s var(--ease, ease); }
+.store-banner:hover img { transform: scale(1.015); }
+.store-eitd { position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px 6px 8px; border-radius: 999px; background: rgba(8,8,10,.78); color: #f4efe4; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.store-eitd img { width: 18px; height: auto; aspect-ratio: auto; transform: none !important; }
+.store-body { display: flex; flex-direction: column; gap: 12px; padding: 28px; border-left: 1px solid var(--line); }
+.store-body h3 { font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
+.store-body p { margin: 0; color: var(--fg-2); font-size: 15px; line-height: 1.55; }
+.store-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: auto; padding-top: 8px; }
+.store-cta .where { color: var(--fg-2); font-size: 13px; }
+.store-made { display: flex; align-items: center; gap: 8px; color: var(--fg-2); font-size: 13px; }
+.store-made img { width: 22px; height: auto; padding: 3px; border-radius: 6px; background: #0b0b0c; }
+@media (max-width: 860px) {
+  .store-feature { grid-template-columns: minmax(0, 1fr); }
+  .store-body { border-left: 0; border-top: 1px solid var(--line); padding: 22px; }
+  .store-body h3 { font-size: 21px; }
+  .store-cta .btn { flex: 1 1 100%; }
+}
 </style>
 
 
@@ -1623,17 +1643,45 @@ main { position: relative; }
     </section>
 
     <section class="wrap shop view" id="shop" data-view="shop" hidden>
-      <div class="soon-lock" role="status" aria-label="Shop locked, coming soon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-        <p>Coming soon</p>
-      </div>
+      <h2>Shop <small>Brandon Beyond</small></h2>
+      <p class="blurb">The first Brandon Beyond product is out now. Future drops get announced on TikTok first.</p>
+      <article class="store-feature" aria-labelledby="store-title">
+        <a class="store-banner" href="https://jackson106.gumroad.com/l/oflceb" target="_blank" rel="noopener" aria-label="Believe in Yourself: Confidence Coaching on Gumroad (opens in a new tab)">
+          <img src="assets/store/confidence-coaching-banner.webp" alt="Believe in Yourself, Confidence Coaching" width="1671" height="941">
+          <span class="store-eitd"><img src="assets/store/echoes-in-the-dark-mark.png" alt="" width="18" height="21">Echoes in the Dark</span>
+        </a>
+        <div class="store-body">
+          <span class="soon">Available now</span>
+          <h3 id="store-title">Believe in Yourself: Confidence Coaching</h3>
+          <p>Confidence coaching from Brandon, built on the same real talk as the videos. Sold through the Jacksons World store on Gumroad.</p>
+          <p class="store-made"><img src="assets/store/echoes-in-the-dark-mark.png" alt="" width="22" height="25">An Echoes in the Dark production</p>
+          <div class="store-cta">
+            <a class="btn btn-accent" href="https://jackson106.gumroad.com/l/oflceb" target="_blank" rel="noopener">Buy now on Gumroad</a>
+            <span class="where">Opens Gumroad in a new tab.</span>
+          </div>
+        </div>
+      </article>
     </section>
 
     <section class="wrap shop view" id="coaching" data-view="coaching" hidden>
-      <div class="soon-lock" role="status" aria-label="Confidence Coaching locked, coming soon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-        <p>Coming soon</p>
-      </div>
+      <h2>Confidence Coaching <small>Believe in Yourself</small></h2>
+      <p class="blurb">Learn to back yourself, from someone who had to learn it the hard way.</p>
+      <article class="store-feature" aria-labelledby="coach-title">
+        <a class="store-banner" href="https://jackson106.gumroad.com/l/oflceb" target="_blank" rel="noopener" aria-label="Believe in Yourself: Confidence Coaching on Gumroad (opens in a new tab)">
+          <img src="assets/store/confidence-coaching-banner.webp" alt="Believe in Yourself, Confidence Coaching" width="1671" height="941">
+          <span class="store-eitd"><img src="assets/store/echoes-in-the-dark-mark.png" alt="" width="18" height="21">Echoes in the Dark</span>
+        </a>
+        <div class="store-body">
+          <span class="soon">Available now</span>
+          <h3 id="coach-title">Believe in Yourself: Confidence Coaching</h3>
+          <p>Confidence coaching from Brandon, built on the same real talk as the videos. Sold through the Jacksons World store on Gumroad.</p>
+          <p class="store-made"><img src="assets/store/echoes-in-the-dark-mark.png" alt="" width="22" height="25">An Echoes in the Dark production</p>
+          <div class="store-cta">
+            <a class="btn btn-accent" href="https://jackson106.gumroad.com/l/oflceb" target="_blank" rel="noopener">Buy now on Gumroad</a>
+            <span class="where">Opens Gumroad in a new tab.</span>
+          </div>
+        </div>
+      </article>
     </section>
   </main>
 
