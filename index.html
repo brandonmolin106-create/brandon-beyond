@@ -1531,12 +1531,9 @@ main { position: relative; }
 .store-feature { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); margin-bottom: 8px; }
 .store-banner { position: relative; display: flex; align-items: center; background: #111; }
 .store-banner img { width: 100%; height: auto; aspect-ratio: 1671 / 941; object-fit: contain; transition: transform .6s var(--ease, ease); }
-.store-banner:hover img { transform: scale(1.015); }
 .store-body { display: flex; flex-direction: column; gap: 12px; padding: 28px; border-left: 1px solid var(--line); }
 .store-body h3 { font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
 .store-body p { margin: 0; color: var(--fg-2); font-size: 15px; line-height: 1.55; }
-.store-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: auto; padding-top: 8px; }
-.store-cta .where { color: var(--fg-2); font-size: 13px; }
 @media (max-width: 860px) {
   .store-feature { grid-template-columns: minmax(0, 1fr); }
   .store-body { border-left: 0; border-top: 1px solid var(--line); padding: 22px; }
@@ -1640,19 +1637,15 @@ main { position: relative; }
 
     <section class="wrap shop view" id="shop" data-view="shop" hidden>
       <h2>Shop <small>Brandon Beyond</small></h2>
-      <p class="blurb">The first Brandon Beyond product is out now. Future drops get announced on TikTok first.</p>
+      <p class="blurb">The first Brandon Beyond product is coming soon. Drops get announced on TikTok first.</p>
       <article class="store-feature" aria-labelledby="store-title">
-        <a class="store-banner" href="https://jackson106.gumroad.com/l/oflceb" target="_blank" rel="noopener" aria-label="Believe in Yourself: Confidence Coaching on Gumroad (opens in a new tab)">
+        <div class="store-banner">
           <img src="assets/store/confidence-coaching-banner.webp" alt="Believe in Yourself, Confidence Coaching" width="1671" height="941">
-        </a>
+        </div>
         <div class="store-body">
-          <span class="soon">Available now</span>
+          <span class="soon">Available soon</span>
           <h3 id="store-title">Believe in Yourself: Confidence Coaching</h3>
-          <p>Confidence coaching from Brandon, built on the same real talk as the videos. Sold through the Jacksons World store on Gumroad.</p>
-          <div class="store-cta">
-            <a class="btn btn-accent" href="https://jackson106.gumroad.com/l/oflceb" target="_blank" rel="noopener">Buy now on Gumroad</a>
-            <span class="where">Opens Gumroad in a new tab.</span>
-          </div>
+          <p>Confidence coaching from Brandon, built on the same real talk as the videos. Coming soon.</p>
         </div>
       </article>
     </section>
@@ -1661,17 +1654,13 @@ main { position: relative; }
       <h2>Confidence Coaching <small>Believe in Yourself</small></h2>
       <p class="blurb">Learn to back yourself, from someone who had to learn it the hard way.</p>
       <article class="store-feature" aria-labelledby="coach-title">
-        <a class="store-banner" href="https://jackson106.gumroad.com/l/oflceb" target="_blank" rel="noopener" aria-label="Believe in Yourself: Confidence Coaching on Gumroad (opens in a new tab)">
+        <div class="store-banner">
           <img src="assets/store/confidence-coaching-banner.webp" alt="Believe in Yourself, Confidence Coaching" width="1671" height="941">
-        </a>
+        </div>
         <div class="store-body">
-          <span class="soon">Available now</span>
+          <span class="soon">Available soon</span>
           <h3 id="coach-title">Believe in Yourself: Confidence Coaching</h3>
-          <p>Confidence coaching from Brandon, built on the same real talk as the videos. Sold through the Jacksons World store on Gumroad.</p>
-          <div class="store-cta">
-            <a class="btn btn-accent" href="https://jackson106.gumroad.com/l/oflceb" target="_blank" rel="noopener">Buy now on Gumroad</a>
-            <span class="where">Opens Gumroad in a new tab.</span>
-          </div>
+          <p>Confidence coaching from Brandon, built on the same real talk as the videos. Coming soon.</p>
         </div>
       </article>
     </section>
