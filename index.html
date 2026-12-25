@@ -1770,11 +1770,11 @@ window.SITE = {
  "location": "Lismore, NSW, Australia",
  "joined": "2022",
  "stats": {
- "followers": 3687,
- "following": 3373,
- "likes": 13400,
- "videos": 425,
- "views": 308579
+ "followers": 3726,
+ "following": 3412,
+ "likes": 13600,
+ "videos": 431,
+ "views": 333517
     },
  "links": {
  "tiktok": "https://www.tiktok.com/@brandonmolina651"
@@ -1821,6 +1821,12 @@ window.SITE = {
     }
 ],
   videos: [
+ {"id": "7723098815221206279", "t": "Santa dance", "c": "songs", "d": "2026-12-25", "s": 16, "v": 2584, "l": 45, "m": "original sound"},
+ {"id": "7722866326368242962", "t": "What is Christmas", "c": "motivation", "d": "2026-12-24", "s": 44, "v": 651, "l": 21, "m": "original sound"},
+ {"id": "7722850715370130695", "t": "Christmas talk in the Santa suit", "c": "motivation", "d": "2026-12-24", "s": 198, "v": 601, "l": 20, "m": "original sound"},
+ {"id": "7722607773531278610", "t": "Cap and cloudy sky talk", "c": "outside", "d": "2026-12-23", "s": 79, "v": 677, "l": 8, "m": "original sound"},
+ {"id": "7719225696370871559", "t": "Keep Going Talk #116", "c": "motivation", "d": "2026-12-14", "s": 53, "v": 981, "l": 13, "m": "original sound"},
+ {"id": "7718825975324167442", "t": "Straight Talk #115", "c": "motivation", "d": "2026-12-13", "s": 239, "v": 704, "l": 19, "m": "original sound"},
  {"id": "7717246489759698194", "t": "Night outside talk", "c": "outside", "d": "2026-12-09", "s": 82, "v": 237, "l": 7, "m": "original sound"},
  {"id": "7716222114990443783", "t": "Note To Self #114", "c": "motivation", "d": "2026-12-06", "s": 211, "v": 422, "l": 17, "m": "original sound"},
  {"id": "7714301487639317767", "t": "You can do it", "c": "motivation", "d": "2026-12-01", "s": 107, "v": 3746, "l": 71, "m": "original sound"},
@@ -2225,7 +2231,7 @@ window.SIZES = {"7717246489759698194": 4594421, "7716222114990443783": 9501876, 
   const VIDEOS = (S.videos || []).map((v, i) => ({
     _i: i, id: v.id, title: v.t || "Untitled", category: v.c, date: v.d || "", dur: v.s || 0,
     views: v.v || 0, likes: v.l || 0, music: v.m || "", tags: v.g || [], pinned: !!v.p, photo: !!v.ph, slide: !!v.sl,
-    get src() { return window.ASSETS ? (window.ASSETS[this.id] ? "https://98c97a92-8212-4075-bb0b-ab023c305df9.frame.claudeusercontent.com/_blob/" + window.ASSETS[this.id] : "") : VBASE + this.id + ".mp4"; },
+    get src() { return window.ASSETS && window.ASSETS[this.id] ? "https://98c97a92-8212-4075-bb0b-ab023c305df9.frame.claudeusercontent.com/_blob/" + window.ASSETS[this.id] : VBASE + this.id + ".mp4"; },
     poster: CBASE + v.id + ".jpg", url: "https://www.tiktok.com/@" + P.handle + "/video/" + v.id
   }));
   const byId = Object.fromEntries(VIDEOS.map(v => [v.id, v]));
